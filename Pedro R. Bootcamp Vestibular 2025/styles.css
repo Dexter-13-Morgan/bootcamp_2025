@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    font-family:'Poppins',sans-serif;
+    background-color: #001c43;
+    color: #ffffff;
+ }
+.logo {
+    width: 150px;
+} 
+
+ .menu{
+
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 18px 32px;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.banner {
+    width: 100%;
+    height: auto;
+    max-height: 525px;
+    object-fit: cover;
+    margin: 0 auto;
+    background: linear-gradient(to bottom, transparent, rgba(0, 28, 67, 0.8));
+}
+.cursos{
+    padding: 50px 20px;
+    text-align: center;
+}
+.cursos h2{
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #ffffff;
+}
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    width: 280px;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 28, 67, 0.8);
+    transition: transform 0.3s ease-in-out;
+}
+
+.card img {
+     width: 100%;
+     height: 200px;
+     object-fit: cover;
+     border-radius: 8px;
+     
+}
+
+.card h3 {
+    margin-top: 15px;
+    font-size: 22px;
+    color: #001c43;
+    font-weight: bold;
+}
+
+.card p {
+    font-size: 14px;
+    color: #333;
+    margin: 15px 0;
+}
+
+button, .card .btn{
+    background-color: #001c43;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.card .bnt:houver {
+    background-color: #5cb5f0;
+}
+
